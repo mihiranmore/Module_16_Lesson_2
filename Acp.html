@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carausel</title>
+
+        <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .carausel {
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .carausel img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    </style>
+
+</head>
+<body>
+    
+    <div class="carausel">
+        <img id="image" src="https://img.magnific.com/premium-photo/closeup-juicy-burger-with-cheese-lettuce-tomato-onion_1294240-7874.jpg?semt=ais_hybrid&w=740&q=80">
+    </div>
+
+    <script>
+
+        let images = [
+            "https://img.magnific.com/premium-photo/closeup-juicy-burger-with-cheese-lettuce-tomato-onion_1294240-7874.jpg?semt=ais_hybrid&w=740&q=80",
+            "https://img.magnific.com/premium-photo/delicious-pepperoni-pizza-slice-being-lifted-showing-stretched-melted-cheese-toppings_127934-110519.jpg?semt=ais_hybrid&w=740&q=80",
+            "https://img.magnific.com/premium-photo/delicious-penne-pasta-with-tomato-sauce_861748-48382.jpg?semt=ais_hybrid&w=740&q=80",
+            "https://t3.ftcdn.net/jpg/15/22/41/78/360_F_1522417813_WK3WxJiBVri0DZmftdh31Dw2gpKoKVwC.jpg",
+            "https://production.owner-pluto.net/images/funnel/images/cb8d2a19-61d6-4632-946c-17ea012bab8c?fit=cover&h=768&w=768"
+        ];
+
+        let index = 0;
+
+        setInterval(function() {
+            index = (index + 1) % images.length;
+            document.getElementById("image").src = images[index]
+        }, 3000)
+    </script>
+</body>
+</html>
